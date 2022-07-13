@@ -1,1 +1,0 @@
-https://firebase.google.com/docs/auth/ios/github-auth?hl=ko&authuser=0
